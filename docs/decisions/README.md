@@ -1,7 +1,6 @@
 # Decisions
 
 This folder is for lightweight architecture and implementation decisions.
-
 Suggested decision records:
 - tech stack choice
 - vector store choice
