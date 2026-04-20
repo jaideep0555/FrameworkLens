@@ -9,4 +9,5 @@ Suggested decision records:
 - retrieval strategy
 - citation format and abstain policy
 
+
 Use one file per decision when the project starts making irreversible choices.
