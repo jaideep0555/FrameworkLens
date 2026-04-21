@@ -1,0 +1,146 @@
+# Source Plan
+
+## Goal
+Collect an initial corpus of about 50 to 60 pages focused on AI agent frameworks and agentic workflow concepts.
+
+## Domain notes
+- **LlamaIndex** moved from `docs.llamaindex.ai` to `developers.llamaindex.ai`. Use the new domain below.
+- **Anthropic** moved from `docs.anthropic.com` to `platform.claude.com/docs`. Old URLs 301-redirect but canonical forms are used below.
+
+---
+
+## Pilot set — 10 pages
+
+Start here. Validate chunk quality on these before expanding.
+
+| # | Framework | URL |
+|---|---|---|
+| 1 | LangGraph | https://docs.langchain.com/oss/python/langgraph/overview |
+| 2 | LangGraph | https://docs.langchain.com/oss/python/langgraph/workflows-agents |
+| 3 | AutoGen | https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/tutorial/agents.html |
+| 4 | AutoGen | https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/design-patterns/mixture-of-agents.html |
+| 5 | CrewAI | https://docs.crewai.com/en/concepts/crews |
+| 6 | CrewAI | https://docs.crewai.com/en/concepts/agents |
+| 7 | LlamaIndex | https://developers.llamaindex.ai/python/examples/agent/agent_workflow_basic/ |
+| 8 | LlamaIndex | https://developers.llamaindex.ai/python/module_guides/workflow/ |
+| 9 | OpenAI | https://openai.github.io/openai-agents-python/ |
+| 10 | Anthropic | https://www.anthropic.com/research/building-effective-agents |
+
+---
+
+## Full corpus — by framework
+
+### LangGraph
+Target themes: overview, workflows, state management, memory, tool execution, multi-agent patterns
+
+| # | Theme | URL |
+|---|---|---|
+| 1 | Overview | https://docs.langchain.com/oss/python/langgraph/overview |
+| 2 | Workflows & agents | https://docs.langchain.com/oss/python/langgraph/workflows-agents |
+| 3 | Multi-agent patterns | https://docs.langchain.com/oss/python/langchain/multi-agent |
+| 4 | Multi-agent tutorial | https://langchain-ai.github.io/langgraph/tutorials/multi_agent/multi-agent-collaboration/ |
+| 5 | Human-in-the-loop | https://docs.langchain.com/oss/python/langchain/human-in-the-loop |
+| 6 | Interrupts (HITL deep dive) | https://docs.langchain.com/oss/python/langgraph/interrupts |
+| 7 | Guides index (persistence, memory, subgraphs) | https://langchain-ai.github.io/langgraph/guides/ |
+
+### AutoGen
+Target themes: framework overview, agents, orchestration, tool use, multi-agent collaboration
+
+| # | Theme | URL |
+|---|---|---|
+| 8 | Agents (v0.4 stable) | https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/tutorial/agents.html |
+| 9 | Teams & orchestration | https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/tutorial/teams.html |
+| 10 | Concepts overview | https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/concepts.html |
+| 11 | Mixture-of-agents pattern | https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/design-patterns/mixture-of-agents.html |
+
+Note: all AutoGen URLs use `/stable/` (v0.4+). Do not use `/0.2/` — that version is deprecated.
+
+### CrewAI
+Target themes: crews, flows, task orchestration, agent roles, tool usage, human review
+
+| # | Theme | URL |
+|---|---|---|
+| 12 | Crews | https://docs.crewai.com/en/concepts/crews |
+| 13 | Agents | https://docs.crewai.com/en/concepts/agents |
+| 14 | Flows | https://docs.crewai.com/en/concepts/flows |
+| 15 | Tasks | https://docs.crewai.com/en/concepts/tasks |
+| 16 | Tools | https://docs.crewai.com/en/concepts/tools |
+| 17 | Sequential process | https://docs.crewai.com/how-to/sequential-process |
+
+Note: use `/en/concepts/` paths. The legacy `/core-concepts/` paths redirect to the homepage.
+
+### LlamaIndex
+Target themes: agents, workflows, tool use, retrieval integration, orchestration patterns
+
+| # | Theme | URL |
+|---|---|---|
+| 18 | Agent intro | https://developers.llamaindex.ai/python/understanding/agent/ |
+| 19 | Agent use cases | https://developers.llamaindex.ai/python/use_cases/agents/ |
+| 20 | Agentic RAG strategies | https://developers.llamaindex.ai/python/optimizing/agentic_strategies/agentic_strategies/ |
+| 21 | Workflow intro (event-driven) | https://developers.llamaindex.ai/python/module_guides/workflow/ |
+| 22 | AgentWorkflow basic | https://developers.llamaindex.ai/python/examples/agent/agent_workflow_basic/ |
+| 23 | Multi-agent patterns | https://developers.llamaindex.ai/python/understanding/agent/multi_agent/ |
+| 24 | Function-calling agent workflow | https://developers.llamaindex.ai/python/examples/workflow/function_calling_agent/ |
+| 25 | ReAct agent workflow | https://developers.llamaindex.ai/python/examples/workflow/react_agent/ |
+
+Note: domain changed. Use `developers.llamaindex.ai/python/` not `docs.llamaindex.ai/en/stable/`.
+
+### OpenAI
+Target themes: agents guide, tool use, orchestration, MCP, multi-agent
+
+| # | Theme | URL |
+|---|---|---|
+| 26 | Agents SDK overview | https://openai.github.io/openai-agents-python/ |
+| 27 | Agent definition | https://openai.github.io/openai-agents-python/agents/ |
+| 28 | Tools | https://openai.github.io/openai-agents-python/tools/ |
+| 29 | Multi-agent orchestration | https://openai.github.io/openai-agents-python/multi_agent/ |
+| 30 | MCP in Agents SDK | https://openai.github.io/openai-agents-python/mcp/ |
+| 31 | Building agents track | https://developers.openai.com/tracks/building-agents |
+| 32 | Orchestration and handoffs | https://developers.openai.com/api/docs/guides/agents/orchestration |
+| 33 | Agents API guide | https://developers.openai.com/api/docs/guides/agents |
+
+### Anthropic
+Target themes: tool use, workflows, agent design patterns, prompt and orchestration guidance
+
+| # | Theme | URL |
+|---|---|---|
+| 34 | Building effective agents (flagship) | https://www.anthropic.com/research/building-effective-agents |
+| 35 | Tool use overview | https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview |
+| 36 | How to implement tool use | https://platform.claude.com/docs/en/agents-and-tools/tool-use/implement-tool-use |
+| 37 | Memory tool | https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool |
+| 38 | Computer use | https://platform.claude.com/docs/en/build-with-claude/computer-use |
+| 39 | Prompt engineering overview | https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview |
+| 40 | Claude 4 prompting best practices | https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-4-best-practices |
+| 41 | Chain complex prompts | https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/chain-prompts |
+| 42 | Context windows (agentic context mgmt) | https://platform.claude.com/docs/en/build-with-claude/context-windows |
+
+---
+
+## Collection rules
+- prefer official docs first
+- add blog posts only if technically substantive
+- avoid duplicate pages and navigational mirrors
+- avoid changelog/release-note clutter
+- save source metadata as you collect URLs
+
+## Volume plan
+- **10 pilot pages** — see pilot set above
+- **expand to ~42 pages** — full corpus above
+- add up to ~18 additional pages from high-signal technical posts or missing themes
+
+## URLs cut and why
+The following were evaluated and excluded:
+
+| Reason | Examples |
+|---|---|
+| Deprecated version | All `autogen/0.2/` URLs — v0.2 is end-of-life |
+| 404 | `docs.langchain.com/langgraph-platform/langgraph-basics/4-human-in-the-loop` |
+| 403 blocked | `ibm.com/think/topics/langgraph` |
+| GitHub READMEs (not docs) | `github.com/langchain-ai/langgraph`, `github.com/crewaiinc/crewai` |
+| Course enrollment (no prose) | `academy.langchain.com/courses/intro-to-langgraph` |
+| Legacy paths → homepage | `docs.crewai.com/core-concepts/Crews/` and all other `/core-concepts/` URLs |
+| Sketchy provenance | `openaitoolshub.org` — not affiliated with OpenAI or Microsoft |
+| Off-topic (Claude Code CLI) | `code.claude.com/docs/en/sub-agents` — Claude Code CLI feature, not an API framework |
+| Marketing/no technical depth | `gooddata.com`, `openxcell.com`, `devcom.com` blog posts |
+| Paywalled | `link.springer.com` Agentic AI survey |
+| Nav index with no prose | AG2 blog category index, LlamaIndex examples index |
